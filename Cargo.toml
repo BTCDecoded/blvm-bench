@@ -22,8 +22,8 @@ criterion = "0.5"
 
 # Bitcoin Commons dependencies for benchmarking
 # `profile` adds per-block [TIMING] logs in connect_block (I/O heavy); enable via crate feature `consensus-profile`.
-blvm-consensus = { version = ">=0.1, <1", features = ["production", "local-spec-lock", "smallvec", "benchmarking"] }
-blvm-protocol = { version = ">=0.1, <1", features = ["production", "benchmarking", "utxo-commitments"], optional = true }
+blvm-consensus = { version = "0.1", features = ["production", "local-spec-lock", "smallvec", "benchmarking"] }
+blvm-protocol = { version = "0.1", features = ["production", "benchmarking", "utxo-commitments"], optional = true }
 # Node-layer benches opt in via `node-benches` so default `cargo check --benches` stays lean.
 blvm-node = { path = "../blvm-node", optional = true, default-features = false, features = ["redb", "production", "protocol-verification", "dandelion", "nix", "libc"] }
 
